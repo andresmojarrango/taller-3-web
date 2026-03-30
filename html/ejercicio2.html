@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Karma – Free HTML5 template based on Bootstrap responsive framework.">
+  
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      background: #fff;
+    }
+
+  
+    nav {
+      background-color: #1e2a3a;
+      display: flex;
+      align-items: center;
+      padding: 0 40px;
+      height: 56px;
+    }
+
+    .nav-logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #fff;
+      margin-right: auto;
+      letter-spacing: 1px;
+    }
+
+    .nav-logo span {
+      color: #4db8d8;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      height: 100%;
+    }
+
+    .nav-links li a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 0 18px;
+      height: 56px;
+      color: #ccc;
+      text-decoration: none;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .nav-links li a .icon {
+      font-size: 1rem;
+    }
+
+    .nav-links li.active a,
+    .nav-links li a:hover {
+      background-color: #4db8d8;
+      color: #fff;
+    }
+
+    
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 340px;
+      background-color: #b0b8c8;
+      overflow: hidden;
+    }
+
+    .hero-img-placeholder {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #8899aa 0%, #c0c8d8 50%, #d0d8e8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    .hero-img-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      position: absolute;
+      bottom: 48px;
+      left: 0;
+      right: 0;
+      background-color: rgba(180, 80, 80, 0.82);
+      color: #fff;
+      padding: 12px 30px;
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+
+    .hero-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.3);
+      color: #fff;
+      border: none;
+      font-size: 1.5rem;
+      padding: 10px 14px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .hero-arrow:hover { background: rgba(0,0,0,0.6); }
+    .hero-arrow.left  { left: 10px; }
+    .hero-arrow.right { right: 10px; }
+
+    .hero-dots {
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+    }
+
+    .hero-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #4db8d8;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .hero-dots span.inactive { background: #aaa; }
+
+  
+    .about-section {
+      background-color: #ececec;
+      padding: 40px;
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+    }
+
+    .about-label {
+      background-color: #4db8d8;
+      color: #fff;
+      font-size: 2.2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 280px;
+      padding: 40px 30px;
+      text-transform: uppercase;
+    }
+
+    .about-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      padding-left: 40px;
+      flex: 1;
+    }
+
+    .about-photo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background-color: #aaa;
+      overflow: hidden;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.7rem;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-photo p {
+      font-size: 0.82rem;
+      color: #555;
+      text-align: center;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text p {
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .about-text a { color: #e05; text-decoration: none; }
+
+   
+    .team-section {
+      background-color: #f5f5f5;
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+
+    .team-members {
+      display: flex;
+      gap: 40px;
+      flex: 1;
+      justify-content: flex-start;
+    }
+
+    .team-member {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .team-avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background-color: #bbb;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.7rem;
+    }
+
+    .team-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .team-member .name {
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .team-member .role {
+      font-size: 0.78rem;
+      color: #777;
+    }
+
+    .team-label {
+      background-color: #4db8d8;
+      color: #fff;
+      font-size: 2.2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 280px;
+      padding: 40px 30px;
+      margin-left: auto;
+    }
+
+    /* ── SERVICES ── */
+    .services-section {
+      background-color: #f5f5f5;
+      padding: 0 40px 40px;
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+    }
+
+    .services-label {
+      background-color: #e8a020;
+      color: #fff;
+      font-size: 2.2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 280px;
+      padding: 40px 30px;
+    }
+
+    .services-items {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      margin-left: 0;
+    }
+
+    .service-item {
+      display: flex;
+      align-items: stretch;
+    }
+
+    .service-icon-box {
+      background-color: #1e2a3a;
+      color: #fff;
+      width: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .service-icon-box.active { background-color: #e8a020; }
+
+    .service-text-box {
+      background-color: #e8a020;
+      color: #fff;
+      padding: 14px 20px;
+      flex: 1;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .service-text-box h3 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    .service-text-box p {
+      font-size: 0.78rem;
+      line-height: 1.6;
+      opacity: 0.92;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">KAR<span>MA</span></div>
+    <ul class="nav-links">
+      <li class="active">
+        <a href="#"><span class="icon">🏠</span> HOME</a>
+      </li>
+      <li>
+        <a href="#"><span class="icon">👤</span> ABOUT US</a>
+      </li>
+      <li>
+        <a href="#"><span class="icon">⚙️</span> SERVICES</a>
+      </li>
+      <li>
+        <a href="#"><span class="icon">💼</span> PORTFOLIO</a>
+      </li>
+      <li>
+        <a href="#"><span class="icon">✏️</span> BLOG</a>
+      </li>
+      <li>
+        <a href="#"><span class="icon">✉️</span> CONTACT</a>
+      </li>
+    </ul>
+  </nav>
+
+  
+  <section class="hero">
+    <div class="hero-img-placeholder">
+     <img src="../resources/flor.png" alt="">
+    </div>
+
+    <button class="hero-arrow left">&#8249;</button>
+    <button class="hero-arrow right">&#8250;</button>
+
+    <div class="hero-caption">
+      Quisque gravida ac nisl nec ultrices. Mauris tincidunt magna vitae feugiat tincidunt. Donec elit arcu,
+      accumsan quis sagittis vitae, porttitor et velit.
+    </div>
+
+    <div class="hero-dots">
+      <span></span>
+      <span class="inactive"></span>
+      <span class="inactive"></span>
+    </div>
+  </section>
+
+  
+  <section class="about-section">
+    <div class="about-label">ABOUT US</div>
+
+    <div class="about-content">
+      <div class="about-photo">
+        <div class="avatar">
+         
+            <img src="../resources/linda.png" alt="">
+        </div>
+        <p>Linda, CEO</p>
+      </div>
+
+      <div class="about-text">
+        <p>
+          Karma is <a href="#">free HTML5 template</a> based on Bootstrap responsive framework.
+          Feel free to use this layout for any website.
+        </p>
+        <p>
+          Vestibulum ac enim. Vestibulum at mollis, justo, eu elementum nisi. Sed consequat odio eget
+          nunc tristique venenatis. Nullam non eros molestie, tristique libero ut, lacinia diam.
+        </p>
+        <p>
+          Integer hendrerit nibh at aliquam tincidunt. Duis auctor congue arcu eget congue. Vestibulum
+          tristique sollicitudin est, non porttitor est viverra quis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="team-section">
+    <div class="team-members">
+
+      <div class="team-member">
+        <div class="team-avatar">
+        
+            <img src="../resources/nancy.png" alt="">
+        </div>
+        <span class="name">Noncy</span>
+        <span class="role">Manager</span>
+      </div>
+
+      <div class="team-member">
+        <div class="team-avatar">
+         
+          <img src="../resources/mary.png" alt="Mary">
+        </div>
+        <span class="name">Mary</span>
+        <span class="role">Designer</span>
+      </div>
+
+      <div class="team-member">
+        <div class="team-avatar">
+          
+            <img src="../resources/helen.png" alt="Helen">
+        </div>
+        <span class="name">Helen</span>
+        <span class="role">Artist</span>
+      </div>
+
+    </div>
+
+    <div class="team-label">OUR TEAM</div>
+  </section>
+
+ 
+  <section class="services-section">
+    <div class="services-label">SERVICES</div>
+
+    <div class="services-items">
+
+      <div class="service-item">
+        <div class="service-icon-box active">✏️</div>
+        <div class="service-text-box">
+          <h3>Web Design</h3>
+          <p>
+            Donec vehicula lectus ac ultrices aliquam. Pellentesque aliquam erat justo, nec auctor sem
+            vulputate vitae. Praesent varius neque in dolor cursus dictum. Donec dignissim nibh nec
+            adipiscing vehicula.
+          </p>
+          <p>
+            Mobile website template is ready to use for your website. Quisque euismod enim et dignissim
+            dictum. Vivamus eu tortor pharetra, mollis orci eget, pulvinar nisl.
+          </p>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <div class="service-icon-box">⚙️</div>
+        <div class="service-text-box" style="background:#d09010;">
+          <h3>Development</h3>
+          <p>Servicio de desarrollo web a medida para tu empresa.</p>
+        </div>
+      </div>
+
+      <div class="service-item">
+        <div class="service-icon-box">📊</div>
+        <div class="service-text-box" style="background:#b87e10;">
+          <h3>Analytics</h3>
+          <p>Análisis de datos y métricas para optimizar tu presencia online.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

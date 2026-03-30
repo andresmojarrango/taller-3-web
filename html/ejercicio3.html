@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora nuestras secciones: Opción 1, Opción 2, Opción 3 y más. Encuentra información, noticias e imágenes destacadas en un solo lugar.">
+  <meta name="author" content="Andres Mojarrango">
+  <title>Ejercicio CSS # 3</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      color: #222;
+      background: #fff;
+      padding: 20px 30px;
+    }
+
+    
+    nav {
+      display: flex;
+      gap: 0;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+
+    nav a {
+      color: #0000cc;
+      text-decoration: underline;
+      font-size: 0.9rem;
+      padding: 0 10px;
+      border-right: 1px solid #555;
+    }
+
+    nav a:first-child { padding-left: 0; }
+    nav a:last-child  { border-right: none; }
+
+    nav a:hover { color: #0000ff; }
+
+   
+    .main-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr 140px;
+      gap: 16px;
+      align-items: start;
+    }
+
+    
+  
+
+    .group-box {
+      border: 1px solid #888;
+      padding: 10px;
+      position: relative;
+      margin-bottom: 14px;
+    }
+
+    .group-box legend {
+      font-size: 0.8rem;
+      color: #333;
+      padding: 0 4px;
+    }
+
+    fieldset.group-box {
+      border: 1px solid #888;
+    }
+
+    .main-image {
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .main-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .col-left p {
+      line-height: 1.65;
+      color: #333;
+      margin-bottom: 12px;
+      font-size: 0.83rem;
+    }
+
+   
+
+
+    .center-top-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .center-top-row .thumb {
+      height: 60px;
+      overflow: hidden;
+      background: #ddd;
+    }
+
+    .center-top-row .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .center-main-image {
+      width: 100%;
+      height: 200px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .center-main-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .col-center p {
+      line-height: 1.65;
+      color: #333;
+      margin-bottom: 12px;
+      font-size: 0.83rem;
+    }
+
+    .center-bottom-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .center-bottom-row .thumb {
+      height: 70px;
+      overflow: hidden;
+      background: #ddd;
+    }
+
+    .center-bottom-row .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+   
+    .col-right {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .col-right .thumb {
+      width: 100%;
+      height: 70px;
+      overflow: hidden;
+      background: #ddd;
+    }
+
+    .col-right .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    
+    footer {
+      border-top: 2px solid #555;
+      margin-top: 24px;
+      padding-top: 8px;
+      font-size: 0.75rem;
+      color: #777;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <nav>
+    <a href="#">Opción 1</a>
+    <a href="#">Opción 2</a>
+    <a href="#">Opción 3</a>
+    <a href="#">Opción 4</a>
+    <a href="#">Opción 5</a>
+    <a href="#">Opción 6</a>
+  </nav>
+
+  
+  <div class="main-layout">
+
+   
+    <div class="col-left">
+      <fieldset class="group-box">
+        <legend>Group Name</legend>
+        <div class="main-image">
+          <img src="https://picsum.photos/seed/nature1/500/300" alt="Imagen principal">
+        </div>
+      </fieldset>
+
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula felis nec libero
+      tincidunt, in consequat nisl facilisis. Pellentesque habitant morbi tristique senectus et netus
+      et malesuada fames ac turpis egestas. Vivamus varius orci vel lectus convallis, a sodales nulla
+      dignissim.</p>
+
+      <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure
+      dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+
+      <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim
+      id est laborum. Curabitur pretium tincidunt lacus, nulla facilisis nisl tempor sed.</p>
+    </div>
+
+  
+    <div class="col-center">
+      <div class="center-top-row">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/city42/300/150" alt="Miniatura 1">
+        </div>
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/forest77/300/150" alt="Miniatura 2">
+        </div>
+      </div>
+
+      <div class="center-main-image">
+        <img src="https://picsum.photos/seed/mountain55/600/400" alt="Imagen central">
+      </div>
+
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant morbi tristique
+      senectus et netus et malesuada fames ac turpis egestas. Vivamus varius orci vel lectus convallis,
+      sodales nulla dignissim at.</p>
+
+      <div class="center-bottom-row">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/ocean11/300/150" alt="Miniatura 3">
+        </div>
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/desert88/300/150" alt="Miniatura 4">
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col-right">
+      <div class="thumb">
+        <img src="https://picsum.photos/seed/lake33/200/150" alt="Miniatura lateral 1">
+      </div>
+      <div class="thumb">
+        <img src="https://picsum.photos/seed/village99/200/150" alt="Miniatura lateral 2">
+      </div>
+      <div class="thumb">
+        <img src="https://picsum.photos/seed/bridge22/200/150" alt="Miniatura lateral 3">
+      </div>
+      <div class="thumb">
+        <img src="https://picsum.photos/seed/canyon66/200/150" alt="Miniatura lateral 4">
+      </div>
+      <div class="thumb">
+        <img src="https://picsum.photos/seed/flower44/200/150" alt="Miniatura lateral 5">
+      </div>
+    </div>
+
+  </div>
+
+
+  <footer>
+    &copy; 2024 – Todos los derechos reservados
+  </footer>
+
+</body>
+</html>

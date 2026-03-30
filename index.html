@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Principal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .menu {
+      background: #ffffff;
+      width: 100%;
+      max-width: 420px;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .menu h1 {
+      margin-bottom: 24px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #111;
+    }
+
+    .menu nav {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      background: #111;
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 10px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .menu a:hover {
+      background: #333;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <main class="menu">
+    <h1>Menú Principal</h1>
+    <nav>
+      <a href="html/ejercicio1.html">Ejemplo CSS # 1</a>
+      <a href="html/ejercicio2.html">Ejemplo CSS # 2</a>
+      <a href="html/ejercicio3.html">Ejemplo CSS # 3</a>
+    </nav>
+  </main>
+</body>
+</html>

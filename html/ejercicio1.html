@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Power Grid Homepage – Explora nuestras secciones de inicio, blog, carreras y contacto.">
+  <meta name="author" content="Andres Mojarrango">
+  <title>EEjemplo CSS # 1</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #363636;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    
+    .page-wrapper {
+      width: 800px;
+      background-color: #666;
+      border: 3px solid #333;
+      padding: 10px;
+    }
+
+    
+    header {
+      background-color: #c8960a;
+      text-align: center;
+      padding: 20px 0;
+      margin-bottom: 6px;
+    }
+
+    header h1 {
+      color: #fff;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    
+    nav {
+      display: flex;
+      background-color: #777;
+      margin-bottom: 8px;
+    }
+
+    nav a {
+      flex: 1;
+      text-align: center;
+      padding: 10px 0;
+      color: #c8960a;
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid #aaa;
+      background-color: #ddd;
+      transition: background 0.2s;
+    }
+
+    nav a:hover {
+      background-color: #c8960a;
+      color: #fff;
+    }
+
+    
+    .content-area {
+      display: flex;
+      gap: 8px;
+      background-color: #777;
+      padding: 8px;
+    }
+
+    /* Columna genérica */
+    .column {
+      background-color: #ddd;
+      display: flex;
+      flex-direction: column;
+      padding: 10px;
+    }
+
+    .column-small  { flex: 1; }
+    .column-medium { flex: 1.4; }
+    .column-large  { flex: 2.8; }
+
+  
+    .img-placeholder {
+      width: 100%;
+      background-color: #999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.75rem;
+      text-align: center;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .img-placeholder.short  { height: 100px; }
+    .img-placeholder.medium { height: 120px; }
+    .img-placeholder.tall   { height: 250px; }
+
+    .img-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+  
+    .column p {
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #222;
+      margin-bottom: 12px;
+      flex-grow: 1;
+    }
+
+  
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 8px 0;
+      background-color: #ddd;
+      border: 1px solid #999;
+      color: #333;
+      font-size: 0.85rem;
+      text-align: center;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+      margin-top: auto;
+    }
+
+    .btn:hover {
+      background-color: #bbb;
+    }
+
+    
+    footer {
+      background-color: #c8960a;
+      text-align: center;
+      padding: 12px 0;
+      margin-top: 8px;
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+  
+    <header>
+      <h1>Power Grid Homepage</h1>
+    </header>
+
+    
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Blog</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact Us</a>
+    </nav>
+
+    
+    <div class="content-area">
+
+    
+      <div class="column column-small">
+        <div class="img-placeholder short">
+         
+            <img src="../resources/pintura.png" alt="">
+          
+        </div>
+        <p>This is some awesome content that is on the page.</p>
+        <a href="#" class="btn">Go Somewhere</a>
+      </div>
+
+      
+      <div class="column column-medium">
+        <div class="img-placeholder medium">
+          
+         <img src="../resources/bambi.png" alt="">
+        </div>
+        <p>This is more content than the previous box, but less than the next.</p>
+        <a href="#" class="btn">Click Me</a>
+      </div>
+
+
+      <div class="column    column-large">
+        <div class="img-p   laceholder tall">
+            
+             <img src="../resources/chivo.png   " width="80%" height="90%" alt="">   
+        </div>  
+        <p>We have lots of content here to show that content can grow, and everything can be the same size if you use flexbox. Even if this has tons of text, it will line up with the other sections.</p>
+        <a href="#" class="btn">Do Something</a>
+      </div>
+
+    </div>
+
+   
+    <footer>
+      Copyright &copy; 2016
+    </footer>
+
+  </div>
+
+</body>
+</html>
